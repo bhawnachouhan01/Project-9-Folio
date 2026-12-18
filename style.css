@@ -1,0 +1,35 @@
+.block-container{max-width:1180px;padding:2.7rem 4.5% 2rem}
+[data-testid="stHeader"]{background:transparent}
+[data-testid="stSidebar"]{border-right:1px solid #d8d7cb}
+[data-testid="stSidebarUserContent"]{padding-top:2.6rem}
+.mast{display:flex;align-items:center;justify-content:space-between;gap:12px;border-bottom:2px solid #183d37;padding-bottom:12px}
+.brand{font: bold 44px/1 Georgia,serif;letter-spacing:-2px}
+.brand span,.headline em{color:#aa4126}
+.eyebrow,.smallcap{font:700 11px/1.5 system-ui;letter-spacing:1.8px;text-transform:uppercase}
+.smallcap{color:#a53f24}
+.headline{font:normal clamp(36px,4.1vw,67px)/1.08 Georgia,serif;letter-spacing:-1.9px;margin:25px 0 10px}
+.deck{font:17px/1.55 system-ui;color:#53665e;margin-bottom:10px}
+[data-testid="stForm"]{background:#fff;border:1px solid #d4d8d1;box-shadow:0 5px 18px #11383408;padding:20px 24px}
+[data-testid="stForm"] button{min-height:42px}
+[data-testid="stMetricValue"]{font-family:Georgia,serif}
+[data-testid="stText"]{font:16px/1.6 system-ui;overflow-wrap:anywhere}
+[data-testid="stSidebar"] h2{font: bold 26px/1.15 Georgia,serif}
+[data-testid="stSidebar"] hr{margin:8px 0}
+.byline{padding-top:15px;border-top:1px solid #b8c2ba;font-size:13px;color:#496259}
+.note{margin-top:8px;border-top:1px solid #c8d0c6;padding:14px 0 6px}
+.note strong{font: bold 23px Georgia,serif;display:block;margin-bottom:8px}
+.note p{color:#526761;font-size:15px}
+@media(max-width:700px){.block-container{padding:3.7rem 5% 1rem}.mast .eyebrow{font-size:9px;letter-spacing:1px}.brand{font-size:36px}.headline{letter-spacing:-1px}.deck{font-size:15px}}
+
+/* The native disclosure works with a mouse, touch, Enter and Space. */
+.model-row {font-size:14px;line-height:22px;position:relative;margin-bottom:-10px}
+.model-info {position:absolute;top:0;right:0;width:100%;pointer-events:none}
+.model-info summary {pointer-events:auto;cursor:pointer;list-style:none;display:grid;place-items:center;
+ margin-left:auto;width:20px;height:20px;border:1.5px solid #23564d;border-radius:50%;
+ font: bold 15px/1 Georgia,serif;color:#23564d}
+.model-info summary::-webkit-details-marker {display:none}
+.model-info summary:hover,.model-info[open] summary {background:#153c37;color:white}
+.model-info summary:focus-visible {outline:2px solid #a53f24;outline-offset:3px}
+.model-info[open] {position:relative;margin-top:-22px}
+.model-info div {pointer-events:auto;padding:10px 12px;margin:8px 0;background:#fff;
+ border-radius:8px;border:1px solid #cedbd3;font-size:13px;line-height:1.5}
