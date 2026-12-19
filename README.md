@@ -1,16 +1,48 @@
-# Folio • Project 9 • AI-Powered News Research and Summarization
+# 📰 Folio — AI-Powered News Research & Summarization
 
-**Bhawna Chouhan | Data Science & AI Internship**
+**Project 9 | Data Science & AI Internship**
 
-The app helps an equity analyst compare recent English news about an Indian or international topic. It shows an executive summary, reported developments, possible market effects, uncertainties and one short summary per source. There is no fixed dataset or login.
+**Prepared by:** Bhawna Chouhan
+
+Folio turns recent English news into **English or Hindi research briefs**. Compare coverage of two companies, explore how publishers describe each story and check key findings against the **original articles**.
+
+### 🚀 [Launch the live app →][live-app]
+
+[![Streamlit Live App](https://img.shields.io/badge/Streamlit-Live%20App-FF4B4B?logo=streamlit&logoColor=white)][live-app]
+![Python 3.12](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)
+![LangChain 1.7.0](https://img.shields.io/badge/LangChain-1.7.0-1C3C3C?logo=langchain&logoColor=white)
+![Groq API](https://img.shields.io/badge/Groq-API-F55036)
+![NewsAPI](https://img.shields.io/badge/NewsAPI-English%20News-22577A)
+
+[live-app]: https://project-9-folio-bhawnachouhan-live.streamlit.app/
+
+---
+
+## Try a company comparison
+
+1. Select **Company research** and search for **Reliance Industries** using the last seven days.
+2. Open **Overview** and expand a key point to see its source. Follow the publisher link to verify the claim.
+3. Search for **Tata Motors** using the same date range, article limit and sort order.
+4. Open **Compare** to see which publishers covered both companies and how the tone differs.
+
+## What you can explore
+
+| Feature | What it does |
+| --- | --- |
+| News search | Find Indian and international coverage by topic, company, date or publisher. |
+| AI research brief | Separate reported developments from possible market effects and uncertainties. |
+| Coverage analysis | Explore daily article counts, publisher mix, common words and English sentiment. |
+| Long articles | Paste up to 18,000 characters. Extract key sentences locally or request a Groq summary. |
+| Video | Create a silent MP4 recap or find related YouTube videos with direct watch links. |
+| Downloads | Save a PDF, Word, TXT or HTML report, download its CSS or open the source CSV in Excel. |
 
 ## Quick start
 
-On Windows with Python 3.12 and the Python launcher installed, double-click **Start_Folio.bat** inside the extracted folder. This creates a virtual environment, checks dependencies and starts Streamlit. To run individual steps in VS Code, use the commands below.
+If your copy includes **Start_Folio.bat**, double-click it on Windows with Python 3.12 and the Python launcher installed. This creates a virtual environment, checks dependencies and starts Streamlit. To run individual steps in VS Code, use the commands below.
 
 **Try Folio without keys.** Select **Paste an article**, enter your own English text, leave **Local only** on and click **Analyse article**. Scroll to the selected sentences and tone score. The app processes text on the machine hosting Streamlit. Run it locally for private use. This feature does not call a model or retrieve news.
 
-## Updated model, video and export options
+## Model, video and export options
 
 **Model** has four friendly names. Balanced Response is the default and follows GROQ_MODEL. Quick Response, Alternative Response and Backup Response use three other distinct Groq models. Choose Backup manually if your account cannot use a model. The labels are presets, not measured speed or quality guarantees. Model identifiers stay in configuration and Python.
 
@@ -20,11 +52,9 @@ On Windows with Python 3.12 and the Python launcher installed, double-click **St
 
 **Export** provides a printable PDF, a spreadsheet-friendly source CSV, Word, TXT, a standalone web report and its CSS stylesheet. The PDF recreates the Folio colours and typography on A4 pages. HTML embeds the design rules so the page works by itself. The CSS file contains the styling only. Direct video URLs found before export are included in AI reports.
 
-**Upgrade from the previous ZIP** by extracting to a new folder, copying your private .env into it, then running Start_Folio.bat. Add the optional video key only if needed. Do not reuse an old environment without installing the updated requirements.
-
 ## 1. Start in VS Code on Windows
 
-1. Extract the ZIP. In VS Code choose **File > Open Folder** and open **Folio**. You should see app.py directly in the Explorer.
+1. Clone or download the repository. In VS Code choose **File > Open Folder** and select the folder containing **app.py**. You should see app.py directly in the Explorer.
 2. Install Python 3.12 if needed. Open **Terminal > New Terminal** in VS Code. Use PowerShell. Run each command separately.
 
 ```powershell
@@ -37,7 +67,7 @@ These commands use the environment directly, so PowerShell activation is unneces
 
 ## 2. Configure your keys privately
 
-Register at [NewsAPI](https://newsapi.org/register) and create a key in [GroqCloud](https://console.groq.com/keys). Open the blank .env in VS Code. If missing after a Git clone, run `Copy-Item .env.example .env` once. Add each key after its own equals sign without spaces. Save with Ctrl+S.
+Register at [NewsAPI](https://newsapi.org/register) and create a key in [GroqCloud](https://console.groq.com/keys). Open the blank .env in VS Code. If it is missing, create a file named .env beside app.py and use the template below. Add each key after its own equals sign without spaces. Save with Ctrl+S.
 
 ```dotenv
 NEWS_API_KEY=
@@ -46,7 +76,7 @@ GROQ_MODEL=openai/gpt-oss-20b
 YOUTUBE_API_KEY=
 ```
 
-Keep .env local. The .gitignore excludes it, but manually zipping your working folder still includes it. Submit the original clean ZIP. Never show the filled file on screen, in chat or on GitHub. Existing system environment variables take priority. Restart Streamlit after editing keys. For hosted environments use platform secrets and first confirm that the provider plans allow your use. Avoid public deployment with unrestricted access to your quota.
+Keep .env local. The .gitignore excludes it, but manually zipping your working folder still includes it. Never show the filled file on screen, in chat or on GitHub. Existing system environment variables take priority. Restart Streamlit after editing keys. For hosted environments use platform secrets and first confirm that the provider plans allow your use. Avoid public deployment with unrestricted access to your quota.
 
 ## 3. Check the live services and start the app
 
